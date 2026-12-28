@@ -22,7 +22,7 @@
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://codeforces.com/profile/Saisiddu_21">
-    <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="28" alt="Codeforces" />
+    <img src="https://cdn.jsdelivr.net/gh/rahuldkjain/github-profile-readme-generator@master/src/images/icons/Social/codeforces.svg" height="28" alt="Codeforces" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.codechef.com/users/saisiddu_21">
@@ -49,7 +49,7 @@ Hey, I'm **Kolli Sai Siddu**, a **BE Computer Science and Engineering** undergra
 
 <br clear="right" />
 
-<br />
+<hr />
 
 <div align="center">
 
@@ -89,25 +89,33 @@ Hey, I'm **Kolli Sai Siddu**, a **BE Computer Science and Engineering** undergra
 
 </div>
 
-<br />
+<hr />
 
 ### Featured Projects
 
-#### [Peer Connect](https://github.com/Kollisaisiddu21-dev/Peer_Connect)
+<table width="100%">
+  <tr>
+    <td>
+      <h4><a href="https://github.com/Kollisaisiddu21-dev/Peer_Connect">Peer Connect</a></h4>
+      <p>Student peer learning and resource-sharing platform.</p>
+      <p><strong>Highlights:</strong> Full-stack development, authentication, database integration and resource management.</p>
+      <p><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>TiDB</code> · <code>Supabase</code></p>
+    </td>
+  </tr>
+</table>
 
-Student peer learning and resource-sharing platform.  
-**Highlights:** Full-stack development, authentication, database integration and resource management.  
-`React` · `Node.js` · `Express` · `TiDB` · `Supabase`
+<table width="100%">
+  <tr>
+    <td>
+      <h4><a href="https://github.com/seee-yaaa/DAA-PROJECT">Clockwork Courier</a></h4>
+      <p>Delivery route optimization using algorithmic techniques.</p>
+      <p><strong>Highlights:</strong> Graph algorithms, optimization techniques and C++/React integration.</p>
+      <p><code>C++17</code> · <code>React</code> · <code>Vite</code> · <code>Node.js</code> · <code>Express</code></p>
+    </td>
+  </tr>
+</table>
 
-<br />
-
-#### [Clockwork Courier](https://github.com/seee-yaaa/DAA-PROJECT)
-
-Delivery route optimization using algorithmic techniques.  
-**Highlights:** Graph algorithms, optimization techniques and C++/React integration.  
-`C++17` · `React` · `Vite` · `Node.js` · `Express`
-
-<br />
+<hr />
 
 ### GitHub Analytics & Competitive Programming
 
@@ -128,7 +136,7 @@ Delivery route optimization using algorithmic techniques.
     </a>
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://codeforces.com/profile/Saisiddu_21">
-      <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="28" alt="Codeforces Saisiddu_21" />
+      <img src="https://cdn.jsdelivr.net/gh/rahuldkjain/github-profile-readme-generator@master/src/images/icons/Social/codeforces.svg" height="28" alt="Codeforces Saisiddu_21" />
     </a>
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://www.codechef.com/users/saisiddu_21">
