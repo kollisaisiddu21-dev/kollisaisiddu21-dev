@@ -93,27 +93,10 @@ Hey, I'm **Kolli Sai Siddu**, a **BE Computer Science and Engineering** undergra
 
 ### Featured Projects
 
-<table width="100%">
-  <tr>
-    <td>
-      <h4><a href="https://github.com/Kollisaisiddu21-dev/Peer_Connect">Peer Connect</a></h4>
-      <p>Student peer learning and resource-sharing platform.</p>
-      <p><strong>Highlights:</strong> Full-stack development, authentication, database integration and resource management.</p>
-      <p><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>TiDB</code> · <code>Supabase</code></p>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td>
-      <h4><a href="https://github.com/seee-yaaa/DAA-PROJECT">Clockwork Courier</a></h4>
-      <p>Delivery route optimization using algorithmic techniques.</p>
-      <p><strong>Highlights:</strong> Graph algorithms, optimization techniques and C++/React integration.</p>
-      <p><code>C++17</code> · <code>React</code> · <code>Vite</code> · <code>Node.js</code> · <code>Express</code></p>
-    </td>
-  </tr>
-</table>
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Peer Connect** | A student peer-learning and resource-sharing platform with authentication, resource management, and student interactions. | `React` `Node.js` `Express.js` `TiDB` `Supabase` | [Repo](https://github.com/Kollisaisiddu21-dev/Peer_Connect) · [Demo](https://peerconnect-pi.vercel.app/) |
+| **Clockwork Courier** | A delivery route optimization system using graph algorithms, battery-aware routing, and a C++17 optimization engine. | `C++17` `React` `Vite` `Node.js` `Express` | [Repo](https://github.com/seee-yaaa/DAA-PROJECT) |
 
 <hr />
 
